@@ -1,5 +1,20 @@
 # 経営情報学専門演習Ⅰ (2022)
 
+## [11/04] 地理情報の活用(3):商圏人口の推定 (part 1)
+* 講義資料：
+    * [PDF]
+[15_地理情報の活用(3)：商圏人口の推定_part1_スライド(Japanese_version)](https://www.dropbox.com/s/ws6ctm219g9m3tp/15_%E5%95%86%E5%9C%8F%E4%BA%BA%E5%8F%A3%E3%81%AE%E6%8E%A8%E5%AE%9A_part1_%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%28Japanese_version%29.pdf?dl=0)
+
+    * [PDF]
+[15_地理情報の活用(3)：商圏人口の推定_part1_スライド(English_version)](https://www.dropbox.com/s/x803j2dnfxwkh4l/15_%E5%95%86%E5%9C%8F%E4%BA%BA%E5%8F%A3%E3%81%AE%E6%8E%A8%E5%AE%9A_part1_%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%28English%20version%29.pdf?dl=0)
+
+    * [Colab Notebook]
+         * [GIS3_1_GeoDataFrame.ipynb](https://www.dropbox.com/s/o4x12d0ds2126cp/GIS3_1_GeoDataFrame.ipynb?dl=0)
+         * [GIS3_2_CoordinateReferenceSystem.ipynb
+](https://www.dropbox.com/s/5ynq8ih9u16kd9h/GIS3_2_CoordinateReferenceSystem.ipynb?dl=0)
+
+***
+
 ## [10/28] 地理情報の活用(2):人口密度分布の可視化
 * 講義資料：
     * [PDF]
